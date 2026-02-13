@@ -1,0 +1,14 @@
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/bin/Debug/net8.0/Assigement05
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/bin/Debug/net8.0/Assigement05.deps.json
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/bin/Debug/net8.0/Assigement05.runtimeconfig.json
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/bin/Debug/net8.0/Assigement05.dll
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/bin/Debug/net8.0/Assigement05.pdb
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.GeneratedMSBuildEditorConfig.editorconfig
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.AssemblyInfoInputs.cache
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.AssemblyInfo.cs
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.csproj.CoreCompileInputs.cache
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.dll
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/refint/Assigement05.dll
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.pdb
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/Assigement05.genruntimeconfig.cache
+/home/mahmoud/RiderProjects/Assigement05/Assigement05/obj/Debug/net8.0/ref/Assigement05.dll
